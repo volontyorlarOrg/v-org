@@ -21,3 +21,8 @@ npm-debug.log*
 .impeccable/
 .vercel
 .env*
+
+# agent guides and docs stay in local checkouts
+AGENTS.md
+CLAUDE.md
+docs/
