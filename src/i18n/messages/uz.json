@@ -39,6 +39,7 @@
     "applications": "Arizalar",
     "users": "Arizachilar",
     "attendance": "Davomat",
+    "certificates": "Sertifikatlar",
     "activity": "Mening amallarim",
     "waiting": {
       "changesRequested": "tuzatish uchun qaytarilgan",
@@ -845,6 +846,85 @@
       "verifyingDescription": "Administrator tekshirayotgan yuborilgan natijalar. Soat va XP tasdiqlangach qoʻshiladi."
     },
     "hoursLine": "Soat: {hours}"
+  },
+  "certificates": {
+    "title": "Sertifikatlar",
+    "description": "Ishtiroki tasdiqlangan volontyorlar va maʼqullangan oʻtgan tadbirlar ishtirokchilari uchun sertifikatlar. Volontyor koʻrishidan oldin har birini administrator tasdiqlaydi.",
+    "sections": {
+      "toIssue": "Berilishi kerak",
+      "toIssueLabel": "berilishi kerak",
+      "toIssueDescription": "Ayrim ishtirokchilariga hali sertifikat yuborilmagan yoki administrator sertifikatni qaytargan tadbirlar.",
+      "waiting": "Administratorda",
+      "waitingLabel": "administratorda",
+      "waitingDescription": "Tasdiqlashga yuborilgan. Administrator tasdiqlagach, volontyor sertifikatini koʻradi.",
+      "issued": "Berilgan",
+      "issuedLabel": "berilgan"
+    },
+    "empty": {
+      "title": "Sertifikat beriladigan tadbirlar yoʻq",
+      "description": "Administrator tadbir natijalarini tasdiqlagach yoki oʻtgan tadbirni maʼqullagach, sertifikatlar ochiladi."
+    },
+    "source": {
+      "vacancy": "Vakansiya",
+      "pastEvent": "Oʻtgan tadbir"
+    },
+    "row": {
+      "participants": "{count, plural, other {# ishtirokchi}}",
+      "notSent": "Yuborilmagan: {count}",
+      "returned": "Qaytarilgan: {count}",
+      "pending": "Administratorda: {count}",
+      "approved": "Berilgan: {count}",
+      "issue": "Berish",
+      "view": "Ochish"
+    },
+    "desk": {
+      "back": "Sertifikatlar",
+      "description": "Kimga sertifikat berilishini tanlang. Ayniqsa ajralib turganlar uchun maqtov yozing: administrator tasdiqlagach, u sertifikatda chiqadi. Ismlar, soatlar va sanalar tasdiqlangan natijalardan olinadi va avtomatik toʻldiriladi; bu yerda faqat maqtov yoziladi.",
+      "date": "Tadbir sanasi: {date}",
+      "roster": "Ishtirokchilar",
+      "rosterLabel": "ishtirokchi",
+      "selectAll": "Hali yuborilmaganlarning hammasini tanlash ({count})",
+      "select": "Tanlash: {name}",
+      "hours": "{count, plural, other {# soat}}",
+      "status": {
+        "none": "Berilmagan",
+        "pending": "Administratorda",
+        "approved": "Berilgan",
+        "rejected": "Rad etilgan",
+        "cancelled": "Qaytarib olingan",
+        "revoked": "Bekor qilingan"
+      },
+      "addPraise": "Maqtov qoʻshish",
+      "removePraise": "Maqtovni olib tashlash",
+      "praise": "Maqtov",
+      "praisePlaceholder": "Bu volontyor nimani ayniqsa yaxshi bajardi?",
+      "praiseHelp": "Tasdiqlangandan keyin sertifikatda chiqadi.",
+      "praiseCount": "{count} / {max}",
+      "reviewNote": "Administrator: {note}",
+      "revokedNote": "Administrator tomonidan bekor qilingan: {note}",
+      "selected": "Tanlangan: {count}",
+      "withPraise": "maqtov bilan: {count}",
+      "send": "Tasdiqlashga yuborish",
+      "issueTitle": "Sertifikatlar tasdiqlashga yuborilsinmi?",
+      "issueDescription": "Oluvchilar: {count}. Volontyor koʻrishidan oldin administrator har bir sertifikatni tekshiradi.",
+      "issueDescriptionWithPraise": "Oluvchilar: {count}, maqtov bilan: {praised}. Volontyor koʻrishidan oldin administrator har bir sertifikatni tekshiradi.",
+      "issueSubmit": "Tasdiqlashga yuborish",
+      "issuePending": "Yuborilmoqda…",
+      "issueSuccess": "Tasdiqlashga yuborildi",
+      "withdraw": "Qaytarib olish",
+      "withdrawTitle": "Sertifikat qaytarib olinsinmi?",
+      "withdrawDescription": "{name} uchun sertifikat administrator navbatidan chiqadi. Keyinroq uni yana yuborishingiz mumkin.",
+      "withdrawSubmit": "Qaytarib olish",
+      "withdrawPending": "Qaytarib olinmoqda…",
+      "withdrawSuccess": "Sertifikat qaytarib olindi"
+    },
+    "errors": {
+      "certificateEventNotFound": "Bu tadbir endi sertifikatlar uchun ochiq emas.",
+      "certificateNotEligible": "Tanlanganlardan kimdir endi sertifikat ola olmaydi. Sahifani yangilab, qayta urinib koʻring.",
+      "certificateAlreadyIssued": "Tanlanganlardan kimdadir allaqachon sertifikat bor yoki u tasdiqlashni kutmoqda. Sahifani yangilang.",
+      "certificateNotFound": "Bu sertifikat endi mavjud emas.",
+      "certificateNotPending": "Administrator bu sertifikat boʻyicha allaqachon qaror qabul qilgan."
+    }
   },
   "activity": {
     "title": "Mening amallarim",

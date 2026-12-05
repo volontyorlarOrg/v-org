@@ -11,6 +11,31 @@ export type Endpoint = {
 };
 
 export const endpoints = {
+  certificateEvents: {
+    method: "GET",
+    path: "/org/certificates/events",
+    contract: "published",
+  },
+  vacancyCertificates: {
+    method: "GET",
+    path: "/org/opportunities/{id}/certificates",
+    contract: "published",
+  },
+  pastEventCertificates: {
+    method: "GET",
+    path: "/org/past-event-rosters/{id}/certificates",
+    contract: "published",
+  },
+  createCertificateBatch: {
+    method: "POST",
+    path: "/org/certificate-batches",
+    contract: "published",
+  },
+  cancelCertificate: {
+    method: "POST",
+    path: "/org/certificates/{id}/cancel",
+    contract: "published",
+  },
   pastEventRosters: {
     method: "GET",
     path: "/org/past-event-rosters",

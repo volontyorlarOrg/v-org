@@ -39,6 +39,7 @@
     "applications": "Applications",
     "users": "Applicants",
     "attendance": "Attendance",
+    "certificates": "Certificates",
     "activity": "My activity",
     "waiting": {
       "changesRequested": "returned for changes",
@@ -845,6 +846,85 @@
       "verifyingDescription": "Submitted results an administrator is checking. Hours and XP follow approval."
     },
     "hoursLine": "Hours: {hours}"
+  },
+  "certificates": {
+    "title": "Certificates",
+    "description": "Certificates for volunteers whose attendance was verified and for participants of approved past events. An administrator approves each one before the volunteer sees it.",
+    "sections": {
+      "toIssue": "To issue",
+      "toIssueLabel": "to issue",
+      "toIssueDescription": "Events with participants who haven't been sent a certificate yet, or whose certificate an administrator returned.",
+      "waiting": "With the administrator",
+      "waitingLabel": "with the administrator",
+      "waitingDescription": "Sent for approval. Volunteers see their certificate once an administrator approves it.",
+      "issued": "Issued",
+      "issuedLabel": "issued"
+    },
+    "empty": {
+      "title": "No events to issue certificates for",
+      "description": "Certificates open once an administrator verifies an event's results or approves a past event."
+    },
+    "source": {
+      "vacancy": "Vacancy",
+      "pastEvent": "Past event"
+    },
+    "row": {
+      "participants": "{count, plural, one {# participant} other {# participants}}",
+      "notSent": "Not sent: {count}",
+      "returned": "Returned: {count}",
+      "pending": "With the administrator: {count}",
+      "approved": "Issued: {count}",
+      "issue": "Issue",
+      "view": "View"
+    },
+    "desk": {
+      "back": "Certificates",
+      "description": "Choose who receives a certificate. Add praise for anyone who stood out: it appears on their certificate once an administrator approves it. Names, hours and dates come from the verified results and are set automatically; only the praise is written here.",
+      "date": "Event date: {date}",
+      "roster": "Participants",
+      "rosterLabel": "participants",
+      "selectAll": "Select everyone not sent yet ({count})",
+      "select": "Select {name}",
+      "hours": "{count, plural, one {# hour} other {# hours}}",
+      "status": {
+        "none": "Not issued",
+        "pending": "With the administrator",
+        "approved": "Issued",
+        "rejected": "Rejected",
+        "cancelled": "Withdrawn",
+        "revoked": "Revoked"
+      },
+      "addPraise": "Add praise",
+      "removePraise": "Remove praise",
+      "praise": "Praise",
+      "praisePlaceholder": "What did this volunteer do especially well?",
+      "praiseHelp": "Printed on the certificate after approval.",
+      "praiseCount": "{count} / {max}",
+      "reviewNote": "Administrator: {note}",
+      "revokedNote": "Revoked by an administrator: {note}",
+      "selected": "Selected: {count}",
+      "withPraise": "with praise: {count}",
+      "send": "Send for approval",
+      "issueTitle": "Send certificates for approval?",
+      "issueDescription": "Recipients: {count}. An administrator checks every certificate before the volunteer sees it.",
+      "issueDescriptionWithPraise": "Recipients: {count}, with praise: {praised}. An administrator checks every certificate before the volunteer sees it.",
+      "issueSubmit": "Send for approval",
+      "issuePending": "Sending…",
+      "issueSuccess": "Sent for approval",
+      "withdraw": "Withdraw",
+      "withdrawTitle": "Withdraw this certificate?",
+      "withdrawDescription": "The certificate for {name} leaves the administrator's queue. You can send it again later.",
+      "withdrawSubmit": "Withdraw",
+      "withdrawPending": "Withdrawing…",
+      "withdrawSuccess": "Certificate withdrawn"
+    },
+    "errors": {
+      "certificateEventNotFound": "This event is no longer open for certificates.",
+      "certificateNotEligible": "Someone you chose can no longer receive a certificate. Reload the page and try again.",
+      "certificateAlreadyIssued": "Someone you chose already has a certificate or one waiting for approval. Reload the page.",
+      "certificateNotFound": "This certificate no longer exists.",
+      "certificateNotPending": "An administrator has already decided on this certificate."
+    }
   },
   "activity": {
     "title": "My activity",

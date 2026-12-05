@@ -11,6 +11,7 @@ export const ROUTE_KEYS = [
   "pastEvents",
   "newPastEvent",
   "attendance",
+  "certificates",
   "activity",
 ] as const;
 
@@ -107,6 +108,15 @@ export const appRoutes: readonly AppRoute[] = [
     icon: "clipboard-check",
   },
   {
+    key: "certificates",
+    hub: "volunteering",
+    path: "/certificates",
+    area: "portal",
+    guard: "session",
+    inNav: true,
+    icon: "award",
+  },
+  {
     key: "pastEvents",
     hub: "volunteering",
     path: "/past-events",
@@ -193,6 +203,10 @@ export function getRoute(key: RouteKey): AppRoute {
 
 export function navHref(key: RouteKey): string {
   return getRoute(key).path;
+}
+
+export function certificateEventHref(source: string, id: string): string {
+  return `${navHref("certificates")}/${encodeURIComponent(source)}/${encodeURIComponent(id)}`;
 }
 
 export function vacancyHref(id: string): string {
